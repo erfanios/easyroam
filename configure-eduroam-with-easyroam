@@ -42,7 +42,7 @@ fi
 
 LegacyOption=
 OpenSSLversion=$(openssl version | awk '{print $2}' | sed -e 's/\..*$//')
-if [ "$OpenSSLversion" -eq "3" ]; then
+if [ "$OpenSSLversion" -ge "3" ]; then
 	LegacyOption="-legacy"
 fi
 
